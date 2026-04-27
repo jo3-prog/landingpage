@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* *{
+    outline: .5px solid limegreen;
+} */
+
+:root {
+    --primary-base: #c8d7d9;
+    --primary-two: #ddf472;
+    --secondary-base: #383335;
+    --secondary-two: #12141d;
+    --tertiary: #1d212f;
+}
+
+a {
+    font-size: 12px;
+}
+
+section {
+    padding: 5rem 8rem;
+    box-sizing: border-box;
+}
+
+.line {
+    border: 0.05rem solid gray;
+}
+
+.header-section {
+    background-color: var(--primary-base);
+}
+
+.hero-container {
+    padding-bottom: 0px;
+}
+
+.feature-section {
+    background-color: var(--secondary-two);
+    color: white;
+}
+
+.feature-icon {
+    background-color: var(--primary-two);
+    border-radius: 100%;
+    width: 3em; 
+    height: 3em;
+    padding: .5rem;
+}
+
+.feature-icon img {    
+    margin: auto;
+}
+
+.content1-section, footer {
+    background-color: #F6F9FC;
+}
+
+.content2-section, .cta-section {
+    background-color: #FFFFFF;
+}
+
+.facts-section {
+    background-color: var(--primary-two);
+}
+
+.cta-section .feature-img {
+    background-color: black;
+    border-radius: 100%;
+    width: 2.8em; 
+    height: 2.8em;
+    padding: .7rem;
+}
+
+.cta-section .feature-img img {
+    margin: auto;
+}
+
+.feature1, .feature2 {
+    border: 1px solid gainsboro;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+footer {
+    padding: 5rem 1.7rem 2rem;
+}
+
+footer .contacts a {
+    font-size: 16px;
+}
+
+footer .line {
+    border-color: gainsboro;
+}
